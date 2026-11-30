@@ -1,0 +1,25 @@
+Unity 2022.3.62f2c1
+UTC 2026-11-30T09:56:07.0106170Z
+素材数 / Assets: 19
+PASS decor_bush_shrub_01.png | 256×512 | pivot (0.50, 0.00) | 256 PPU
+PASS decor_collect_berry_01.png | 128×128 | pivot (0.50, 0.00) | 256 PPU
+PASS decor_collect_sapling_01.png | 128×128 | pivot (0.50, 0.00) | 256 PPU
+PASS decor_collect_twigs_01.png | 128×128 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_rock_boulder_01.png | 256×512 | pivot (0.50, 0.00) | 256 PPU
+PASS decor_scatter_fern_01.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_scatter_fern_02.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_scatter_flower_01.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_scatter_flower_02.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_scatter_leaves_01.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_scatter_leaves_02.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_scatter_mushroom_01.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_scatter_mushroom_02.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_scatter_pebbles_01.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_scatter_pebbles_02.png | 64×64 | pivot (0.50, 0.50) | 256 PPU
+PASS decor_tree_dead_01.png | 256×512 | pivot (0.50, 0.00) | 256 PPU
+PASS decor_tree_oak_01.png | 256×512 | pivot (0.50, 0.00) | 256 PPU
+PASS decor_wood_log_01.png | 256×512 | pivot (0.50, 0.00) | 256 PPU
+PASS decor_wood_stump_01.png | 256×512 | pivot (0.50, 0.00) | 256 PPU
+配置核验失败 / Failed checks: 0
+重导入告警或错误 / Reimport warnings or errors: 0
+Verification environment: isolated Unity preview project with byte-identical delivery PNG and .meta files.

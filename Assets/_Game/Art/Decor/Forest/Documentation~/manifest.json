@@ -1,0 +1,439 @@
+[
+  {
+    "Category": "A 地面散布",
+    "Item": "花",
+    "File": "decor_scatter_flower_01.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      24,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      8,
+      5,
+      48,
+      54
+    ],
+    "SHA256": "a653be7bec29f342670abf66213df8856922785bbfb2f1eb9d9c82bad7ebb1dc"
+  },
+  {
+    "Category": "A 地面散布",
+    "Item": "花",
+    "File": "decor_scatter_flower_02.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      104,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      6,
+      4,
+      53,
+      55
+    ],
+    "SHA256": "118de98c5551332242e486a5cbd59cde9649784e399bc5ddd650da518cbfe2e5"
+  },
+  {
+    "Category": "A 地面散布",
+    "Item": "蕨类",
+    "File": "decor_scatter_fern_01.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      184,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      8,
+      4,
+      49,
+      56
+    ],
+    "SHA256": "ad50fa051b3eb58e0a1accb4967c57542efb2d3dcbf276a84ef21dc64a5d64a5"
+  },
+  {
+    "Category": "A 地面散布",
+    "Item": "蕨类",
+    "File": "decor_scatter_fern_02.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      264,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      4,
+      4,
+      56,
+      55
+    ],
+    "SHA256": "161480e38bae2b8f89777a2ded3e276243fa07eed6d50227be67049790990aa3"
+  },
+  {
+    "Category": "A 地面散布",
+    "Item": "蘑菇",
+    "File": "decor_scatter_mushroom_01.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      344,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      8,
+      6,
+      49,
+      51
+    ],
+    "SHA256": "a78854dbfa511c4a9d9d66ce1cb73d834ea4ada0251988194aec6e9c89312d9b"
+  },
+  {
+    "Category": "A 地面散布",
+    "Item": "蘑菇",
+    "File": "decor_scatter_mushroom_02.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      424,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      6,
+      7,
+      52,
+      49
+    ],
+    "SHA256": "2517f17b5d1d29535e7b8f0116d5add749416313d138d6b8d5c1b4ecdee59e58"
+  },
+  {
+    "Category": "A 地面散布",
+    "Item": "小石子",
+    "File": "decor_scatter_pebbles_01.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      504,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      10,
+      8,
+      44,
+      47
+    ],
+    "SHA256": "69fae473deb00eaa60e0a93e7c8312783a84a090ae07ee96f8919ea3644de0c0"
+  },
+  {
+    "Category": "A 地面散布",
+    "Item": "小石子",
+    "File": "decor_scatter_pebbles_02.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      584,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      7,
+      10,
+      50,
+      43
+    ],
+    "SHA256": "ec58005ab8b566553be6a57798e81895f743c5525df75026bf5666c2cd9e5be1"
+  },
+  {
+    "Category": "A 地面散布",
+    "Item": "落叶堆",
+    "File": "decor_scatter_leaves_01.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      664,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      8,
+      7,
+      49,
+      50
+    ],
+    "SHA256": "6d0011808f54ca993b8b0d0483dc6a4c1aadd1e1a8bd91d5d2130baef0308664"
+  },
+  {
+    "Category": "A 地面散布",
+    "Item": "落叶堆",
+    "File": "decor_scatter_leaves_02.png",
+    "Width": 64,
+    "Height": 64,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      744,
+      24,
+      64,
+      64
+    ],
+    "ContentRect": [
+      6,
+      6,
+      53,
+      51
+    ],
+    "SHA256": "14b1fe2f0f3c448397f480257c5a6ffa91bb778a8697538125e8388804c15e2d"
+  },
+  {
+    "Category": "B 立牌摆件",
+    "Item": "阔叶树",
+    "File": "decor_tree_oak_01.png",
+    "Width": 256,
+    "Height": 512,
+    "PivotX": 0.5,
+    "PivotY": 0,
+    "PPU": 256,
+    "AtlasRect": [
+      12,
+      110,
+      256,
+      512
+    ],
+    "ContentRect": [
+      4,
+      174,
+      248,
+      338
+    ],
+    "SHA256": "3478397d421e1229fbdffba54377274ac8aab4d41060f1831fcbc5102b590289"
+  },
+  {
+    "Category": "B 立牌摆件",
+    "Item": "枯树",
+    "File": "decor_tree_dead_01.png",
+    "Width": 256,
+    "Height": 512,
+    "PivotX": 0.5,
+    "PivotY": 0,
+    "PPU": 256,
+    "AtlasRect": [
+      276,
+      110,
+      256,
+      512
+    ],
+    "ContentRect": [
+      7,
+      99,
+      237,
+      413
+    ],
+    "SHA256": "46906ae3758964a6d0c03dbfe6129cb5d4c21a114aa9ef4071d29ef5a1f683e1"
+  },
+  {
+    "Category": "B 立牌摆件",
+    "Item": "树桩",
+    "File": "decor_wood_stump_01.png",
+    "Width": 256,
+    "Height": 512,
+    "PivotX": 0.5,
+    "PivotY": 0,
+    "PPU": 256,
+    "AtlasRect": [
+      540,
+      110,
+      256,
+      512
+    ],
+    "ContentRect": [
+      27,
+      392,
+      202,
+      120
+    ],
+    "SHA256": "682c35390835736ab0eeb39b1d4a81f853e8c5842042df94483ee920ff6c5a2b"
+  },
+  {
+    "Category": "B 立牌摆件",
+    "Item": "倒木",
+    "File": "decor_wood_log_01.png",
+    "Width": 256,
+    "Height": 512,
+    "PivotX": 0.5,
+    "PivotY": 0,
+    "PPU": 256,
+    "AtlasRect": [
+      804,
+      110,
+      256,
+      512
+    ],
+    "ContentRect": [
+      7,
+      420,
+      242,
+      92
+    ],
+    "SHA256": "d8b572c5ae4a520cd4d88d59c2a185237abc48517d1eda86ea64f058e459ac76"
+  },
+  {
+    "Category": "B 立牌摆件",
+    "Item": "灌木丛",
+    "File": "decor_bush_shrub_01.png",
+    "Width": 256,
+    "Height": 512,
+    "PivotX": 0.5,
+    "PivotY": 0,
+    "PPU": 256,
+    "AtlasRect": [
+      1068,
+      110,
+      256,
+      512
+    ],
+    "ContentRect": [
+      19,
+      371,
+      223,
+      141
+    ],
+    "SHA256": "be9df377c325f90699acc8fd5ce3664a72137bec9cefdba93672b4145c231b3d"
+  },
+  {
+    "Category": "B 立牌摆件",
+    "Item": "大块岩石",
+    "File": "decor_rock_boulder_01.png",
+    "Width": 256,
+    "Height": 512,
+    "PivotX": 0.5,
+    "PivotY": 0,
+    "PPU": 256,
+    "AtlasRect": [
+      1332,
+      110,
+      256,
+      512
+    ],
+    "ContentRect": [
+      15,
+      360,
+      226,
+      152
+    ],
+    "SHA256": "bfe8c8346e764d4543ae15ffb2e30041f1d0cbe2bb4f9e83975cee99f84376dc"
+  },
+  {
+    "Category": "C 可采集物",
+    "Item": "浆果丛",
+    "File": "decor_collect_berry_01.png",
+    "Width": 128,
+    "Height": 128,
+    "PivotX": 0.5,
+    "PivotY": 0,
+    "PPU": 256,
+    "AtlasRect": [
+      24,
+      646,
+      128,
+      128
+    ],
+    "ContentRect": [
+      11,
+      22,
+      112,
+      106
+    ],
+    "SHA256": "328d922d4d749ff83cee3acfee649a27aaf30e3faafd3c8133d5db1f1eb9e0e8"
+  },
+  {
+    "Category": "C 可采集物",
+    "Item": "小树枝堆",
+    "File": "decor_collect_twigs_01.png",
+    "Width": 128,
+    "Height": 128,
+    "PivotX": 0.5,
+    "PivotY": 0.5,
+    "PPU": 256,
+    "AtlasRect": [
+      174,
+      646,
+      128,
+      128
+    ],
+    "ContentRect": [
+      10,
+      34,
+      108,
+      60
+    ],
+    "SHA256": "c677d6b05f20f8fb4afd1733eb4d3e3f4998fa8196e0e196339d4a1039ed09a3"
+  },
+  {
+    "Category": "C 可采集物",
+    "Item": "树苗",
+    "File": "decor_collect_sapling_01.png",
+    "Width": 128,
+    "Height": 128,
+    "PivotX": 0.5,
+    "PivotY": 0,
+    "PPU": 256,
+    "AtlasRect": [
+      324,
+      646,
+      128,
+      128
+    ],
+    "ContentRect": [
+      28,
+      9,
+      66,
+      119
+    ],
+    "SHA256": "1c43f6e7c0a216b60063042e9da42a2040e9afba582df30add9e19fcda75b7ae"
+  }
+]

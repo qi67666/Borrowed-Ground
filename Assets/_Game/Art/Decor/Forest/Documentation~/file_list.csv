@@ -1,0 +1,20 @@
+﻿Category,Item,File,Width,Height,PivotX,PivotY,PPU
+A 地面散布,花,decor_scatter_flower_01.png,64,64,0.5,0.5,256
+A 地面散布,花,decor_scatter_flower_02.png,64,64,0.5,0.5,256
+A 地面散布,蕨类,decor_scatter_fern_01.png,64,64,0.5,0.5,256
+A 地面散布,蕨类,decor_scatter_fern_02.png,64,64,0.5,0.5,256
+A 地面散布,蘑菇,decor_scatter_mushroom_01.png,64,64,0.5,0.5,256
+A 地面散布,蘑菇,decor_scatter_mushroom_02.png,64,64,0.5,0.5,256
+A 地面散布,小石子,decor_scatter_pebbles_01.png,64,64,0.5,0.5,256
+A 地面散布,小石子,decor_scatter_pebbles_02.png,64,64,0.5,0.5,256
+A 地面散布,落叶堆,decor_scatter_leaves_01.png,64,64,0.5,0.5,256
+A 地面散布,落叶堆,decor_scatter_leaves_02.png,64,64,0.5,0.5,256
+B 立牌摆件,阔叶树,decor_tree_oak_01.png,256,512,0.5,0,256
+B 立牌摆件,枯树,decor_tree_dead_01.png,256,512,0.5,0,256
+B 立牌摆件,树桩,decor_wood_stump_01.png,256,512,0.5,0,256
+B 立牌摆件,倒木,decor_wood_log_01.png,256,512,0.5,0,256
+B 立牌摆件,灌木丛,decor_bush_shrub_01.png,256,512,0.5,0,256
+B 立牌摆件,大块岩石,decor_rock_boulder_01.png,256,512,0.5,0,256
+C 可采集物,浆果丛,decor_collect_berry_01.png,128,128,0.5,0,256
+C 可采集物,小树枝堆,decor_collect_twigs_01.png,128,128,0.5,0.5,256
+C 可采集物,树苗,decor_collect_sapling_01.png,128,128,0.5,0,256
